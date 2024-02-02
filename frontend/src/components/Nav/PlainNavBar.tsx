@@ -9,7 +9,15 @@ const PlainNavBar = (): JSX.Element => {
   return (
     <Navbar bg="light" variant="light" expand="lg">
       <Container>
-        <Navbar.Brand href="/">Spleeter Web</Navbar.Brand>
+	<Row>
+	  <Col>
+	    <Image src="/static/dist/woodshedin.ico" rounded />
+	  </Col>
+	  <Col>
+	    <Row><Navbar.Brand href="/">Spleeter Web</Navbar.Brand></Row>
+	    <Row><Navbar.Brand href="https://woodshed.in">for woodshed.in</Navbar.Brand></Row>
+	  </Col>
+	</Row>
       </Container>
     </Navbar>
   );

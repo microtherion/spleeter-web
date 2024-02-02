@@ -12,8 +12,9 @@ module.exports = {
     filename: '[name].js'
   },
   plugins: [
-    new CopyWebpackPlugin({ 
-      patterns: [ 
+    new CopyWebpackPlugin({
+      patterns: [
+        { from: './src/woodshedin.ico' },
         { from: './src/favicon.ico' },
         { from: './src/favicon.svg' },
         { from: './node_modules/@jeffreyca/ffmpeg.wasm-core/dist/*' },
