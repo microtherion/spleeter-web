@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Button, Container, Navbar, Nav } from 'react-bootstrap';
+import { Button, Container, Navbar, Nav, Row, Col, Image } from 'react-bootstrap';
 import { CloudUpload } from 'react-bootstrap-icons';
 import { withRouter, RouteComponentProps } from 'react-router';
 
@@ -22,17 +22,15 @@ const HomeNavBar = (props: Props): JSX.Element => {
 	    <Row><Navbar.Brand href="/">Spleeter Web</Navbar.Brand></Row>
 	    <Row><Navbar.Brand href="https://woodshed.in">for woodshed.in</Navbar.Brand></Row>
 	  </Col>
-	  <Col>
-	    <Navbar.Toggle />
-            <Navbar.Collapse className="text-right">
-            <Nav className="ml-auto">
-              <Button onClick={props.onUploadClick} variant="success mr-3">
-                Upload <CloudUpload />
-              </Button>
-            </Nav>
-            </Navbar.Collapse>
-	  </Col>
 	</Row>
+	<Navbar.Toggle />
+        <Navbar.Collapse className="text-right">
+        <Nav className="ml-auto">
+          <Button onClick={props.onUploadClick} variant="success mr-3">
+              Upload <CloudUpload />
+           </Button>
+        </Nav>
+        </Navbar.Collapse>
       </Container>
     </Navbar>
   );

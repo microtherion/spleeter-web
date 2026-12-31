@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Container, Navbar } from 'react-bootstrap';
+import { Container, Navbar, Row, Col, Image } from 'react-bootstrap';
 import { withRouter } from 'react-router';
 
 /**
